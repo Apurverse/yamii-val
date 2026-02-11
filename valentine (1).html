@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 For Yamii 💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(45deg, #ffb3d9, #ffd9ec, #ffe6f2, #fff0f8);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.4);
+            position: relative;
+            z-index: 10;
+            border: 5px solid #ff69b4;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #ff1493;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 6px rgba(255, 105, 180, 0.3);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .buttons {
+            margin-top: 40px;
+            position: relative;
+            height: 120px;
+        }
+
+        button {
+            font-size: 1.5em;
+            padding: 15px 40px;
+            margin: 10px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        #yesBtn {
+            background: linear-gradient(45deg, #ff1493, #ff69b4);
+            color: white;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.2);
+            box-shadow: 0 8px 25px rgba(255, 20, 147, 0.5);
+        }
+
+        #noBtn {
+            background: linear-gradient(45deg, #ddd, #eee);
+            color: #666;
+            position: absolute;
+            transition: all 0.2s;
+        }
+
+        #noBtn:hover {
+            background: linear-gradient(45deg, #ccc, #ddd);
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 2em;
+            animation: floatHeart 6s infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes floatHeart {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Flynn Rider gif */
+        .flynn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 200px;
+            height: 200px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: float 3s ease-in-out infinite;
+            z-index: 100;
+            border: 5px solid #ff69b4;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Cute animals */
+        .animal {
+            position: absolute;
+            font-size: 3em;
+            animation: wiggle 2s infinite;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+
+        /* Kuromi doll */
+        .kuromi {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            font-size: 5em;
+            animation: spin 4s linear infinite;
+            z-index: 100;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(10deg) scale(1.1); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+
+        /* Sparkles */
+        .sparkle {
+            position: absolute;
+            font-size: 1.5em;
+            animation: sparkle 2s infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Success message */
+        .success {
+            display: none;
+            font-size: 2em;
+            color: #ff1493;
+            margin-top: 30px;
+            animation: celebrate 1s infinite;
+        }
+
+        @keyframes celebrate {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Flynn Rider Smolder -->
+    <img src="https://media.giphy.com/media/IepriDYu8gcidIVZPB/giphy.gif" alt="Flynn Rider Smolder" class="flynn">
+    
+    <!-- Kuromi -->
+    <div class="kuromi">🎀💜</div>
+
+    <div class="container">
+        <h1>💕 Wanna be my Valentine, Yamii? 💕</h1>
+        
+        <div class="buttons">
+            <button id="yesBtn" onclick="sayYes()">Yes! 💖</button>
+            <button id="noBtn" onmouseover="moveButton()" onclick="moveButton()">No</button>
+        </div>
+
+        <div class="success" id="success">
+            🎉 YAY! You made me the happiest! 🎉
+        </div>
+    </div>
+
+    <!-- Cute Animals positioned around -->
+    <div class="animal" style="top: 10%; left: 10%;">🐰</div>
+    <div class="animal" style="top: 15%; right: 15%;">🐱</div>
+    <div class="animal" style="bottom: 15%; left: 15%;">🐻</div>
+    <div class="animal" style="bottom: 20%; right: 20%;">🐼</div>
+    <div class="animal" style="top: 50%; left: 5%;">🦊</div>
+    <div class="animal" style="top: 60%; right: 8%;">🐨</div>
+
+    <script>
+        // Create floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = ['💕', '💖', '💗', '💝', '💓'][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            heart.style.fontSize = (Math.random() * 2 + 1) + 'em';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 300);
+
+        // Create sparkles
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.innerHTML = '✨';
+            sparkle.style.left = Math.random() * 100 + 'vw';
+            sparkle.style.top = Math.random() * 100 + 'vh';
+            document.body.appendChild(sparkle);
+            
+            setTimeout(() => {
+                sparkle.remove();
+            }, 2000);
+        }
+
+        setInterval(createSparkle, 500);
+
+        // Move the No button away
+        function moveButton() {
+            const noBtn = document.getElementById('noBtn');
+            const container = document.querySelector('.buttons');
+            const containerRect = container.getBoundingClientRect();
+            
+            const maxX = containerRect.width - noBtn.offsetWidth;
+            const maxY = containerRect.height - noBtn.offsetHeight;
+            
+            const randomX = Math.random() * maxX;
+            const randomY = Math.random() * maxY;
+            
+            noBtn.style.left = randomX + 'px';
+            noBtn.style.top = randomY + 'px';
+        }
+
+        // Initialize No button position
+        window.onload = function() {
+            const noBtn = document.getElementById('noBtn');
+            noBtn.style.left = '250px';
+            noBtn.style.top = '0px';
+        };
+
+        function sayYes() {
+            const container = document.querySelector('.container');
+            const success = document.getElementById('success');
+            const buttons = document.querySelector('.buttons');
+            
+            buttons.style.display = 'none';
+            success.style.display = 'block';
+            
+            // Extra celebration
+            for(let i = 0; i < 50; i++) {
+                setTimeout(createHeart, i * 50);
+            }
+        }
+    </script>
+</body>
+</html>
